@@ -3,7 +3,7 @@ import unittest
 # conditions:
 # if is_vip = True -> "normal" but with "urgent"|"asap"|"down" -> "high"
 # if is_vip = False -> "low" but with "urgent"|"down" -> high      ***with "refund"| "return" -> "normal"
-#if attachments >=3 and "invoice" increase priority by 1
+
 def classify_priority(subject: str, is_vip: bool) -> str:
 
    words_high = ("urgent", "down", "asap")
