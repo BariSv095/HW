@@ -1,5 +1,6 @@
 import unittest
 
+# adding a comment
 def count_occurrences(text, sub, case_sensitive=True):
     if not case_sensitive:
         text = text.lower()
